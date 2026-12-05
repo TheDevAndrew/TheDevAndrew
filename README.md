@@ -18,14 +18,26 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/electron/electron-original.svg" height="40" alt="electron logo"  />
 </div>
 
 ###
 
+<h2 align="center">Projetos</h2>
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheDevAndrew&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=nightowl&locale=pt-br&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=TheDevAndrew&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=nightowl&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TheDevAndrew&radius=16&theme=nightowl&area=true&order=5&hide_title=false&hide_border=false&custom_title=Gr%C3%A1fico%20de%20contribui%C3%A7%C3%A3o%20de%20Andrew%20Hugendopler" height="300" alt="activity-graph graph"  />
+  <a href="https://thedevandrew.github.io/incantum-launcher/" target="_blank">
+    <img src="https://thedevandrew.github.io/incantum-launcher/sigil.png" height="72" alt="Incantum RP"  />
+  </a>
+  <h3>Incantum RP</h3>
+  <p>Servidor de roleplay de Hogwarts Legacy via ArcaneMP. Desenvolvo os sistemas do servidor e o launcher oficial, que baixa e atualiza o jogo sozinho.</p>
+  <a href="https://thedevandrew.github.io/incantum-launcher/" target="_blank">
+    <img src="https://img.shields.io/badge/Incantum_RP-Launcher-ff8fb7?style=for-the-badge" height="32" alt="Site do Incantum Launcher"  />
+  </a>
+  <a href="https://github.com/TheDevAndrew/incantum-launcher" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=incantum-launcher&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="32" alt="Repositório incantum-launcher"  />
+  </a>
 </div>
 
 ###
